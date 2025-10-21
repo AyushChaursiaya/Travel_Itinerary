@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.itinerary-card {
+  @apply bg-white rounded-lg shadow-md border border-gray-200;
+}
+
+.section-title {
+  @apply text-lg font-semibold text-gray-800 mb-4;
+}
+
+.info-grid {
+  @apply grid grid-cols-2 md:grid-cols-4 gap-4;
+}
